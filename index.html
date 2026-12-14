@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wali M Minanak | Web Developer and AI Professional</title>
+    <meta name="description" content="Front-End Developer and Graphic Designer creating modern, responsive, and visually engaging digital experiences." />
+    <meta name="theme-color" content="#0b0908" />
+    <link rel="icon" type="image/png" href="https://waliminanak.com/assets/img/favicon.png" />
+    <link rel="shortcut icon" href="https://waliminanak.com/assets/img/favicon.png" />
+    <link rel="apple-touch-icon" href="https://waliminanak.com/assets/img/favicon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Wali M Minanak" />
+    <meta property="og:url" content="https://waliminanak.com/" />
+    <meta property="og:title" content="Wali M Minanak | Web Developer and AI Professional" />
+    <meta property="og:description" content="Front-End Developer and Graphic Designer creating modern, responsive, and visually engaging digital experiences." />
+    <meta property="og:image" content="https://waliminanak.com/assets/img/og-image.jpg" />
+    <meta property="og:image:secure_url" content="https://waliminanak.com/assets/img/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Wali M Minanak, Front-End Developer and Graphic Designer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Wali M Minanak | Web Developer and AI Professional" />
+    <meta name="twitter:description" content="Front-End Developer and Graphic Designer creating modern, responsive, and visually engaging digital experiences." />
+    <meta name="twitter:image" content="https://waliminanak.com/assets/img/og-image.jpg" />
+    <script>
+      document.documentElement.classList.add("xj");
+      setTimeout(function () { if (!window.xOK) document.documentElement.classList.remove("xj"); }, 3000);
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    />
+    <style>
+      :root {
+        --hue: 15;
+        --first-color: hsl(var(--hue), 80%, 55%);
+        --gradient-color: linear-gradient(90deg, hsl(var(--hue), 75%, 60%) 0%, hsl(var(--hue), 100%, 85%) 40%, hsl(var(--hue), 100%, 85%) 60%, hsl(var(--hue), 75%, 60%) 100%);
+        --white-color: hsl(var(--hue), 24%, 98%);
+        --black-color: hsl(var(--hue), 12%, 8%);
+        --text-color: hsl(var(--hue), 4%, 70%);
+        --body-color: hsl(var(--hue), 12%, 4%);
+        --container-color: hsl(var(--hue), 8%, 10%);
+        --border-color: hsl(var(--hue), 8%, 20%);
+        --body-font: "Poppins", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+        --second-font: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+        --x-e: cubic-bezier(.2, .8, .2, 1);
+        --x-pad: clamp(1rem, 5vw, 3rem);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+      body { margin: 0; background: var(--body-color); color: var(--text-color); font: 400 15px/1.65 var(--body-font); overflow-x: hidden; padding-bottom: 90px; }
+      body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: .35;
+        background-image: linear-gradient(var(--border-color) 1px, transparent 1px), linear-gradient(90deg, var(--border-color) 1px, transparent 1px);
+        background-size: 64px 64px;
+        -webkit-mask-image: radial-gradient(ellipse at 50% 25%, #000 20%, transparent 75%); mask-image: radial-gradient(ellipse at 50% 25%, #000 20%, transparent 75%); }
+      html.x-nogrid body::before { display: none; }
+      a { color: inherit; }
+      h1, h2, h3, p { margin: 0; }
+      ::selection { background: var(--first-color); color: var(--black-color); }
+      .x-wrap { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; padding: 0 var(--x-pad); }
+      .x-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+      /* blobs: static blur */
+      .x-blob { position: absolute; width: 150px; height: 150px; border-radius: 50%; background: var(--first-color); filter: blur(100px); pointer-events: none; z-index: 0; }
+
+      /* nav */
+      .x-nav { position: sticky; top: 0; z-index: 40; background: hsla(var(--hue), 12%, 4%, .88); border-bottom: 1px solid var(--border-color); }
+      .x-nav .x-wrap { display: flex; align-items: center; gap: 1.5rem; height: 68px; }
+      .x-logo { display: inline-flex; align-items: center; gap: .65rem; min-height: 44px; text-decoration: none; color: var(--white-color); font: 600 1.05rem/1 var(--second-font); }
+      .x-lgi { position: relative; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--first-color); background: var(--black-color); overflow: hidden; flex: none; }
+      .x-lgi b { font: 700 12px var(--second-font); color: var(--first-color); }
+      .x-lgi img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+      .x-links { display: flex; gap: .25rem; margin-left: auto; }
+      .x-links a { text-decoration: none; color: var(--text-color); font-weight: 500; font-size: .9rem; padding: 12px 10px; transition: color .2s; }
+      .x-links a:hover { color: var(--white-color); }
+
+      /* buttons */
+      .x-btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: 0 1.6rem; border: 1px solid var(--first-color); border-radius: 4rem; background: var(--first-color); color: var(--black-color); font: 500 .92rem var(--body-font); text-decoration: none; cursor: pointer; transition: background-color .25s, border-color .25s, color .25s; }
+      .x-btn:hover { background: hsl(var(--hue), 80%, 62%); border-color: hsl(var(--hue), 80%, 62%); }
+      .x-btn--ghost { background: transparent; border-color: var(--border-color); color: var(--white-color); }
+      .x-btn--ghost:hover { background: transparent; border-color: var(--first-color); color: var(--first-color); }
+      .x-btn--sm { min-height: 44px; padding: 0 1.25rem; }
+      .x-btn svg { width: 18px; height: 18px; }
+      .x-btns { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+      /* sections */
+      .x-sec { position: relative; z-index: 1; padding: clamp(5rem, 10vw, 8rem) 0 0; }
+      .x-head { text-align: center; margin-bottom: clamp(2rem, 5vw, 3.5rem); }
+      .x-title { display: table; margin: 0 auto; font: 700 clamp(2rem, 4.5vw, 3rem)/1.15 var(--second-font); color: var(--white-color); letter-spacing: -.01em; }
+      .x-title span { color: var(--first-color); }
+      .x-sub { max-width: 52ch; margin: 1rem auto 0; text-align: center; }
+
+      /* hero */
+      .x-hero { position: relative; z-index: 1; padding: clamp(2.5rem, 6vw, 5rem) 0 2rem; }
+      .x-hgrid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; min-height: calc(100vh - 160px); }
+      .x-hsub { display: table; font: 500 1rem/1.5 var(--body-font); color: var(--text-color); margin-bottom: 1rem; }
+      .x-hsub > b { color: var(--white-color); font-weight: 600; }
+      .x-h1 { font: 700 clamp(1.9rem, 3.6vw, 3rem)/1.15 var(--second-font); color: var(--white-color); }
+      .x-h1a { display: table; }
+      .x-rot { display: block; min-height: 1.15em; margin-top: .1em; font: 700 clamp(2.2rem, 4.4vw, 5rem)/1.15 var(--second-font); color: var(--first-color); white-space: nowrap; letter-spacing: -.02em; }
+      .x-rot::after { content: ""; display: inline-block; width: .07em; height: .9em; margin-left: .06em; vertical-align: -.08em; background: var(--first-color); animation: x-blink .8s steps(1) infinite; }
+      .x-hdesc { max-width: 44ch; margin: 1.25rem 0 2rem; font-size: 1.02rem; }
+      .x-hart { position: relative; display: flex; justify-content: center; padding-top: 3rem; }
+      .x-hart > .x-blob { left: 50%; top: 50%; transform: translate(-50%, -50%); }
+      .x-stack { --s: 1.4; position: relative; width: calc(210px * var(--s)); height: calc(250px * var(--s)); }
+      .x-stack__in { position: absolute; inset: 0; }
+      .x-box { position: absolute; left: 0; bottom: 0; width: 100%; height: 100%; border-radius: 1.5rem; }
+      .x-box1 { background: hsl(var(--hue), 25%, 32%); z-index: 3; }
+      .x-box2 { background: var(--white-color); left: .75rem; bottom: .75rem; transform: rotate(5deg); z-index: 2; }
+      .x-box3 { background: linear-gradient(180deg, hsl(256, 57%, 91%) 0%, hsl(var(--hue), 80%, 65%) 100%); left: 1.5rem; bottom: 1.5rem; transform: rotate(10deg); z-index: 1; }
+      .x-portrait { position: absolute; z-index: 4; width: 270px; height: auto; right: -1rem; bottom: 2.5rem;
+        -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%); mask-image: linear-gradient(to bottom, #000 70%, transparent 100%); }
+      .x-badge { position: absolute; z-index: 5; right: -2rem; bottom: -2rem; width: 100px; height: 100px; border-radius: 50%; background: var(--black-color); }
+      .x-ring { position: absolute; inset: 0; animation: x-spin 8s linear infinite; }
+      .x-ring span { position: absolute; left: 50%; top: 5px; width: .7em; margin-left: -.35em; text-align: center; height: 45px; transform-origin: .35em 45px; transform: rotate(calc(var(--i) * 14.4deg)); font: 600 12px/1 var(--second-font); color: var(--white-color); }
+      .x-badge__btn { position: absolute; left: 50%; top: 50%; width: 48px; height: 48px; margin: -24px 0 0 -24px; border-radius: 50%; background: var(--white-color); color: var(--black-color); display: grid; place-items: center; }
+      .x-badge__btn svg { width: 20px; height: 20px; }
+      @keyframes x-spin { to { transform: rotate(360deg); } }
+      @keyframes x-blink { 50% { opacity: 0; } }
+
+      /* about */
+      .x-about { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+      .x-big { font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.6; color: var(--white-color); }
+      .x-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+      .x-stat { background: var(--container-color); border-radius: 1.5rem; padding: 1.25rem 1rem; text-align: center; }
+      .x-stat b { display: block; font: 700 2.5rem/1 var(--second-font); color: var(--first-color); }
+      .x-stat span { display: block; margin-top: .4rem; font-size: .85rem; }
+
+      /* cards */
+      .x-card { position: relative; background: var(--container-color); border-radius: 1.5rem; padding: 1rem 1rem 3rem; overflow: hidden; isolation: isolate; }
+      .x-card::before { content: ""; position: absolute; z-index: -1; width: 220px; height: 220px; right: -80px; bottom: -90px; border-radius: 50%; background: radial-gradient(circle, hsla(var(--hue), 80%, 55%, .26), transparent 70%); pointer-events: none; }
+      .x-cimg { position: relative; aspect-ratio: 16 / 10; border-radius: 1rem; overflow: hidden; background: var(--black-color); margin-bottom: 1.25rem; }
+      .x-cimg img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s var(--x-e); }
+      .x-card:hover .x-cimg img { transform: scale(1.04); }
+      #certs .x-cimg { aspect-ratio: 4 / 3; }
+      #certs .x-cimg img { object-position: center; }
+      .x-arrow { position: absolute; right: .75rem; bottom: .75rem; width: 48px; height: 48px; border-radius: 50%; background: var(--gradient-color); color: var(--black-color); display: grid; place-items: center; opacity: 0; transform: scale(.8); transition: opacity .3s, transform .3s var(--x-e); }
+      .x-arrow svg { width: 22px; height: 22px; }
+      .x-card:hover .x-arrow, .x-arrow:focus-visible { opacity: 1; transform: none; }
+      .x-cnum { display: table; font: 700 2.25rem/1 var(--second-font); color: var(--first-color); margin-bottom: .6rem; }
+      .x-card h3 { font: 600 1.12rem/1.35 var(--body-font); color: var(--white-color); margin-bottom: .45rem; }
+      .x-card p { font-size: .92rem; }
+      .x-chips { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; padding: 0; margin: .9rem 0 0; }
+      .x-chips li { font-size: .8rem; color: var(--white-color); border: 1px solid var(--border-color); border-radius: 4rem; padding: .15rem .7rem; }
+
+      /* sliders */
+      .x-slider { display: flex; gap: 1.5rem; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; overscroll-behavior-x: contain; padding: 10px 4px 14px; scroll-padding: 0 4px; }
+      .x-slider::-webkit-scrollbar { display: none; }
+      .x-slider:focus-visible { outline: 2px solid var(--first-color); outline-offset: 4px; border-radius: 1.5rem; }
+      .x-slider > .x-card { flex: 0 0 calc((100% - 1.5rem) / 2); scroll-snap-align: start; }
+      #certs .x-slider > .x-card { flex-basis: calc((100% - 3rem) / 3); }
+      .x-pager { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1.25rem; }
+      .x-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; }
+      .x-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--first-color); opacity: .25; transition: opacity .3s, transform .3s var(--x-e); }
+      .x-dots i.on { opacity: 1; transform: scale(1.35); }
+      .x-count { font: 500 12px var(--second-font); color: var(--text-color); min-width: 3.2em; text-align: center; }
+      .x-arr { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--border-color); background: var(--container-color); color: var(--white-color); display: grid; place-items: center; cursor: pointer; transition: border-color .25s, color .25s; }
+      .x-arr:hover { border-color: var(--first-color); color: var(--first-color); }
+      .x-arr svg { width: 20px; height: 20px; }
+      .x-sec > .x-blob { left: 8%; top: 40%; }
+      .x-sec > .x-blob--r { left: auto; right: 6%; top: 55%; }
+      .x-os { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem 1.25rem; margin-top: 2rem; }
+      .x-os p { font-size: .85rem; }
+      .x-os a { display: inline-flex; align-items: center; min-height: 44px; color: var(--white-color); font-weight: 500; text-decoration: none; border-bottom: 1px solid var(--first-color); }
+
+      /* services, skills, contact */
+      .x-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+      .x-grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+      .x-scard { padding: 2rem 1.5rem 2.5rem; }
+      .x-list { list-style: none; padding: 0; margin: 1.1rem 0 0; display: grid; gap: .45rem; }
+      .x-list li { position: relative; padding-left: 1.1rem; font-size: .92rem; }
+      .x-list li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--first-color); }
+      .x-skills { list-style: none; padding: 0; margin: 1.1rem 0 0; display: flex; flex-wrap: wrap; gap: .55rem; }
+      .x-skills li { color: var(--white-color); font-weight: 500; font-size: .9rem; border: 1px solid var(--border-color); border-radius: 4rem; padding: .45rem 1rem; background: var(--body-color); }
+      .x-grid4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+      @media (min-width: 1400px) { .x-grid4 { grid-template-columns: repeat(4, 1fr); } }
+      .x-snum { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+      .x-sico { width: 1.5rem; height: 1.5rem; flex: none; color: var(--first-color); margin-bottom: .4rem; }
+      .x-sgh { display: flex; align-items: center; gap: .65rem; }
+      .x-sgh h3 { margin: 0; }
+      .x-sgh > img, .x-sgh > svg { width: 32px; height: 32px; flex: none; object-fit: contain; color: var(--first-color); }
+      .x-skills li { display: inline-flex; align-items: center; gap: .5rem; }
+      .x-skills li > img, .x-skills li > svg { width: 28px; height: 28px; flex: none; object-fit: contain; color: var(--first-color); }
+      .xj .x-skills .x-u > img, .xj .x-skills .x-u > svg { opacity: 0; transform: scale(.6); transition: opacity .35s ease, transform .45s var(--x-e); }
+      .xj .x-skills .x-u.on > img, .xj .x-skills .x-u.on > svg, .xj .is-built .x-skills .x-u > img, .xj .is-built .x-skills .x-u > svg { opacity: 1; transform: none; }
+      .x-ccard { text-align: center; padding: 2rem 1.5rem 2.25rem; }
+      .x-ccard p { color: var(--white-color); font-size: 1rem; word-break: break-word; }
+      .x-ccard .x-btns { justify-content: center; margin-top: 1.25rem; }
+      .x-foot { position: relative; z-index: 1; margin-top: clamp(5rem, 10vw, 8rem); border-top: 1px solid var(--border-color); padding: 1.5rem 0; font-size: .85rem; }
+      .x-foot .x-wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem; }
+      .x-foot a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: var(--white-color); }
+
+      /* HUD */
+      .x-hud { position: fixed; left: 50%; bottom: 16px; z-index: 45; transform: translateX(-50%); display: flex; align-items: center; gap: 12px; padding: 4px 8px 4px 16px; background: var(--container-color); border: 1px solid var(--border-color); border-radius: 4rem; font: 500 12px var(--second-font); color: var(--text-color); white-space: nowrap; box-shadow: 0 10px 30px rgba(0, 0, 0, .5); overflow: hidden; }
+      .x-avs { display: flex; }
+      .x-avs i { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--container-color); margin-left: -5px; }
+      .x-avs i:first-child { margin-left: 0; }
+      .x-hud strong { color: var(--first-color); font-weight: 600; }
+      .x-tabs { display: flex; gap: 2px; border-left: 1px solid var(--border-color); padding-left: 6px; }
+      .x-tabs button { font: inherit; color: var(--text-color); background: none; border: 0; padding: 6px 8px; min-height: 44px; min-width: 44px; border-radius: 4rem; cursor: pointer; }
+      .x-tabs button:hover { color: var(--white-color); background: hsla(var(--hue), 80%, 55%, .12); }
+      .x-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--first-color); transform: scaleX(0); transform-origin: 0 50%; transition: transform .4s var(--x-e); }
+      .x-toast { position: fixed; left: 50%; bottom: 80px; z-index: 80; transform: translate(-50%, 12px); opacity: 0; background: var(--first-color); color: var(--black-color); font: 500 13px var(--body-font); padding: 10px 18px; border-radius: 4rem; pointer-events: none; transition: opacity .25s, transform .25s var(--x-e); }
+      .x-toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+      /* build system (only with JS) */
+      .xj [data-b] { position: relative; }
+      .x-o { position: absolute; inset: -6px; pointer-events: none; z-index: 6; transition: opacity .45s ease; }
+      .x-card > .x-o { inset: 4px; }
+      .x-o svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+      .x-o rect { fill: hsla(var(--hue), 80%, 55%, .04); stroke: var(--first-color); stroke-width: 1.5; stroke-dasharray: 1; stroke-dashoffset: 1; }
+      .x-hd { position: absolute; inset: -3px; opacity: 0; transition: opacity .2s;
+        background: linear-gradient(var(--white-color), var(--white-color)) 0 0 / 7px 7px no-repeat, linear-gradient(var(--white-color), var(--white-color)) 100% 0 / 7px 7px no-repeat,
+          linear-gradient(var(--white-color), var(--white-color)) 0 100% / 7px 7px no-repeat, linear-gradient(var(--white-color), var(--white-color)) 100% 100% / 7px 7px no-repeat; }
+      .x-o .x-tg { position: absolute; left: 50%; top: 100%; margin-top: 6px; transform: translateX(-50%); background: var(--first-color); color: var(--black-color); font: 600 12px/1.5 var(--second-font); padding: 0 7px; border-radius: 4rem; white-space: nowrap; opacity: 0; transition: opacity .2s; }
+      .x-card > .x-o .x-tg { top: auto; bottom: 8px; margin: 0; }
+      .is-sel > .x-o .x-tg, .is-hd > .x-o .x-hd { opacity: 1; }
+      .is-done > .x-o { opacity: 0; }
+      .xj:not(.x-ready) [data-t] { opacity: 0; }
+      .xj .x-u { opacity: 0; position: relative; }
+      .xj .x-u.on, .xj .is-built .x-u { opacity: 1; }
+      .x-wd { white-space: nowrap; }
+      .x-u.cur::after { content: ""; position: absolute; right: -3px; top: .08em; bottom: .02em; width: 2px; background: var(--first-color); animation: x-blink .8s steps(1) infinite; }
+      .xj [data-f] { transition: opacity .45s ease var(--k, 0ms), transform .5s var(--x-e) var(--k, 0ms); }
+      .xj [data-b]:not(.is-in) [data-f] { opacity: 0; transform: translate3d(0, 12px, 0); }
+      .xj [data-b]:not(.is-built) [data-img] { clip-path: inset(0 100% 100% 0); }
+
+      /* intro */
+      .x-load { display: none; }
+      .xj .x-load { display: grid; place-items: center; position: fixed; inset: 0; z-index: 70; background: var(--body-color); transition: opacity .3s ease; }
+      .x-load.out { opacity: 0; pointer-events: none; }
+      .x-lbox { position: relative; width: 240px; height: 110px; display: grid; place-items: center; align-content: center; gap: 4px; }
+      .x-lbox svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+      .x-lbox rect { fill: none; stroke: var(--first-color); stroke-width: 1.5; stroke-dasharray: 1; stroke-dashoffset: 1; animation: x-draw .6s var(--x-e) forwards; }
+      .x-lbox b { font: 700 1.6rem/1 var(--second-font); color: var(--white-color); }
+      .x-lbox b span, .x-logo span { color: var(--first-color); }
+      .x-lbox small { font: 500 12px var(--second-font); color: var(--text-color); }
+      @keyframes x-draw { to { stroke-dashoffset: 0; } }
+
+      /* agent cursors */
+      .x-ag { position: fixed; left: 0; top: 0; z-index: 50; pointer-events: none; display: flex; align-items: flex-start; will-change: transform; }
+      .x-ag svg { width: 16px; height: 18px; display: block; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .6)); }
+      .x-ag span { margin: 14px 0 0 -2px; font: 600 12px/1.5 var(--second-font); color: var(--black-color); padding: 0 6px; border-radius: 4rem; }
+
+      @media (max-width: 1000px) {
+        #certs .x-slider > .x-card { flex-basis: calc((100% - 1.5rem) / 2); }
+      }
+      @media (max-width: 900px) {
+        .x-hgrid { grid-template-columns: 1fr; min-height: 0; }
+        .x-hart { padding-top: 5rem; margin-bottom: 2.5rem; }
+        .x-stack { --s: 1; }
+        .x-portrait { width: 190px; }
+        .x-badge { right: -1.5rem; bottom: -1.75rem; }
+        .x-about { grid-template-columns: 1fr; }
+        .x-grid3 { grid-template-columns: 1fr 1fr; }
+      }
+      @media (max-width: 700px) {
+        .x-links { display: none; }
+        .x-nav .x-btn { margin-left: auto; }
+        .x-rot { font-size: clamp(1.7rem, 8.6vw, 2.2rem); }
+        .x-grid3, .x-grid2, .x-grid4 { grid-template-columns: 1fr; }
+        .x-stats { gap: .6rem; }
+        .x-stat b { font-size: 2rem; }
+        .x-slider { margin: 0 calc(-1 * var(--x-pad)); padding: 10px var(--x-pad) 14px; scroll-padding: 0 var(--x-pad); gap: 1rem; }
+        .x-slider > .x-card, #certs .x-slider > .x-card { flex-basis: 85%; }
+        .x-arr { display: none; }
+        .x-arrow { opacity: 1; transform: none; }
+        .x-btns .x-btn { flex: 1 1 auto; }
+        .x-hud { gap: 8px; padding: 2px 6px 2px 12px; bottom: 10px; }
+        .x-hud .x-hlab { display: none; }
+        .x-tabs { padding-left: 2px; gap: 0; }
+      }
+      @media (hover: none) { .x-arrow { opacity: 1; transform: none; } }
+      @media (max-width: 400px) { .x-avs { display: none; } .x-logo { font-size: .95rem; } }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { transition: none !important; animation: none !important; }
+        .x-lbox rect { stroke-dashoffset: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="x-load" id="x-load" aria-hidden="true">
+      <div class="x-lbox">
+        <svg><rect width="100%" height="100%" rx="18" pathLength="1" /></svg>
+        <b>Wali<span>.</span></b>
+        <small id="x-lpct">Building · 0%</small>
+      </div>
+    </div>
+    <div class="page" id="top">
+      <header class="x-nav">
+        <div class="x-wrap">
+          <a class="x-logo" href="#top"
+            ><span class="x-lgi"><b>WM</b><img src="https://waliminanak.com/assets/img/favicon.png" alt="" width="40" height="40" onerror="this.remove()" /></span>Wali M Minanak</a
+          >
+          <nav class="x-links" aria-label="Sections">
+            <a href="#about">About</a><a href="#work">Work</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#certs">Certificates</a>
+          </nav>
+          <a class="x-btn x-btn--sm" href="#contact">Contact</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="x-hero" id="hero">
+          <div class="x-wrap x-hgrid">
+            <div>
+              <p class="x-hsub" data-b data-t="c">Hi! I'm <b>Wali M Minanak</b> - Based in Afghanistan</p>
+              <h1 class="x-h1" aria-label="Creative Thinker &amp; Web Developer, Graphic Designer, UI Designer and AI Professional">
+                <span class="x-h1a" id="x-h1a" data-b data-t="c">Creative Thinker &amp;</span>
+                <span class="x-rot" id="x-rot" aria-hidden="true">Web Developer</span>
+              </h1>
+              <p class="x-hdesc" data-b data-t="w">I turn ideas into engaging websites and creative designs that help people and businesses stand out.</p>
+              <div class="x-btns" data-b>
+                <a class="x-btn" href="#work">View My Work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+                <a class="x-btn x-btn--ghost" href="#contact">Contact Me</a>
+              </div>
+            </div>
+            <div class="x-hart">
+              <span class="x-blob" aria-hidden="true"></span>
+              <div class="x-stack" data-b>
+                <div class="x-stack__in" data-img="80">
+                  <span class="x-box x-box3" aria-hidden="true"></span>
+                  <span class="x-box x-box2" aria-hidden="true"></span>
+                  <span class="x-box x-box1" aria-hidden="true"></span>
+                  <img class="x-portrait" src="https://waliminanak.com/assets/img/home-img.webp" alt="Portrait of Wali M Minanak" decoding="async" fetchpriority="high" />
+                  <div class="x-badge">
+                    <div class="x-ring" aria-hidden="true">
+                      <span style="--i:0">E</span><span style="--i:1">X</span><span style="--i:2">P</span><span style="--i:3">L</span><span style="--i:4">O</span><span style="--i:5">R</span><span style="--i:6">E</span><span style="--i:8">-</span><span style="--i:10">M</span><span style="--i:11">O</span><span style="--i:12">R</span><span style="--i:13">E</span><span style="--i:15">-</span><span style="--i:17">L</span><span style="--i:18">E</span><span style="--i:19">T</span><span style="--i:20">'</span><span style="--i:21">S</span><span style="--i:23">-</span>
+                    </div>
+                    <a class="x-badge__btn" href="#about" aria-label="Explore more about Wali"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="x-sec" id="about">
+          <div class="x-wrap">
+            <div class="x-head"><h2 class="x-title" data-b data-t="c">About <span>Me</span></h2></div>
+            <div class="x-about">
+              <p class="x-big" data-b data-t="w">Computer Science student, Front-End Web Developer, Graphic Designer and AI Professional — passionate about my work, disciplined, and focused on results.</p>
+              <div class="x-stats" data-b>
+                <div class="x-stat"><b data-t="n" data-n="2">2</b><span data-f>Projects</span></div>
+                <div class="x-stat"><b data-t="n" data-n="13">13</b><span data-f>Certifications</span></div>
+                <div class="x-stat"><b data-t="n" data-n="4">4</b><span data-f>Services</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="x-sec" id="work">
+          <span class="x-blob" aria-hidden="true"></span>
+          <div class="x-wrap">
+            <div class="x-head"><h2 class="x-title" data-b data-t="c">View My <span>Work</span></h2></div>
+            <div class="x-slider" tabindex="0" aria-label="Projects, scroll sideways">
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/work-img-3.png" alt="Mutabar Properties Portal screenshot" loading="lazy" decoding="async" /><a class="x-arrow" href="https://mutabar-properties-af.waliminanak.chatgpt.site/" target="_blank" rel="noopener" aria-label="Open Mutabar Properties Portal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">01</span>
+                <h3 data-t="c">Mutabar Properties Portal</h3>
+                <p data-t="w">A property management platform to organize and manage real estate listings in one place.</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/jahangsm.png" alt="Jahan GSM landing page screenshot" loading="lazy" decoding="async" /><a class="x-arrow" href="https://jahangsm.vercel.app/" target="_blank" rel="noopener" aria-label="Open Jahan GSM at jahangsm.vercel.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">02</span>
+                <h3 data-t="c">Jahan GSM</h3>
+                <p data-t="w">A landing page for Jahan GSM Mobile Phone Repair Center.</p>
+              </article>
+            </div>
+            <div class="x-pager">
+              <button class="x-arr" type="button" data-dir="-1" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+              <span class="x-dots" aria-hidden="true"></span><span class="x-count">1 / 2</span>
+              <button class="x-arr" type="button" data-dir="1" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+            </div>
+            <div class="x-os" data-b>
+              <p>Open source · Dari-Community member</p>
+              <a href="https://mima-translator.vercel.app" target="_blank" rel="noopener">Mima Translator ↗</a>
+              <a href="https://daricommunity.vercel.app" target="_blank" rel="noopener">Dari-Community site ↗</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="x-sec" id="services">
+          <div class="x-wrap">
+            <div class="x-head"><h2 class="x-title" data-b data-t="c">My <span>Services</span></h2></div>
+            <div class="x-grid4">
+              <article class="x-card x-scard" data-b>
+                <span class="x-cnum" data-t="c">01</span>
+                <h3 data-t="c">Website Development</h3>
+                <p data-t="w">Professional, responsive, user-friendly websites.</p>
+                <ul class="x-list" data-t="w"><li>Web Development</li><li>Landing Page Development</li><li>Responsive Design</li><li>Interactive Web Experiences</li></ul>
+              </article>
+              <article class="x-card x-scard" data-b>
+                <span class="x-cnum" data-t="c">02</span>
+                <h3 data-t="c">Graphic Design</h3>
+                <p data-t="w">Creative visuals that bring ideas and brands to life.</p>
+                <ul class="x-list" data-t="w"><li>Brand Identity</li><li>Brochure</li><li>Logo</li><li>Social Media</li><li>Marketing Materials and Campaigns</li><li>Presentations</li><li>Print &amp; Digital</li></ul>
+              </article>
+              <article class="x-card x-scard" data-b>
+                <span class="x-cnum" data-t="c">03</span>
+                <h3 data-t="c">UI Design</h3>
+                <p data-t="w">Intuitive, visually appealing interfaces.</p>
+                <ul class="x-list" data-t="w"><li>Website &amp; Landing Page UI</li><li>Dashboard Design</li><li>Website Redesign</li><li>Accessibility-Focused Design</li></ul>
+              </article>
+              <article class="x-card x-scard" data-b>
+                <div class="x-snum"><span class="x-cnum" data-t="c">04</span><svg class="x-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/><path d="M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7z"/><path d="M5 2.5l.5 1.5 1.5.5-1.5.5L5 6.5 4.5 5 3 4.5l1.5-.5z"/></svg></div>
+                <h3 data-t="c">AI Professional</h3>
+                <p data-t="w">I use AI tools to plan, research, create and ship faster — from content and data insights to building and deploying AI-powered apps.</p>
+                <ul class="x-list" data-t="w"><li>AI-Powered App Building &amp; Deployment</li><li>Prompt Engineering</li><li>AI Content Creation</li><li>AI Research &amp; Data Analysis</li><li>AI Writing &amp; Communication</li><li>AI Brainstorming &amp; Planning</li></ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="x-sec" id="skills">
+          <div class="x-wrap">
+            <div class="x-head"><h2 class="x-title" data-b data-t="c">My <span>Skills</span></h2></div>
+            <div class="x-grid3">
+              <article class="x-card x-scard" data-b>
+                <div class="x-sgh"><img src="https://waliminanak.com/assets/img/front-end.svg" alt="" width="32" height="32" loading="lazy" decoding="async" onerror="this.style.display='none'" /><h3 data-t="c">Front-End</h3></div>
+                <ul class="x-skills" data-t="i"><li><img src="https://waliminanak.com/assets/img/skills-frontend-1.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />HTML</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-2.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />CSS</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-3.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />JavaScript</li><li><img src="https://waliminanak.com/assets/img/bootstrap.png" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Bootstrap</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-6.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Git</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-7.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />GitHub</li><li><img src="https://waliminanak.com/assets/img/skills-backend-3.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Node.js</li><li><img src="https://waliminanak.com/assets/img/npm.png" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />npm</li></ul>
+              </article>
+              <article class="x-card x-scard" data-b>
+                <div class="x-sgh"><img src="https://waliminanak.com/assets/img/graphic-design.svg" alt="" width="32" height="32" loading="lazy" decoding="async" onerror="this.style.display='none'" /><h3 data-t="c">Graphic Design</h3></div>
+                <ul class="x-skills" data-t="i"><li><img src="https://waliminanak.com/assets/img/ps.png" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Adobe Photoshop</li><li><img src="https://waliminanak.com/assets/img/canva.webp" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Canva</li><li><img src="https://waliminanak.com/assets/img/figma.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Figma</li><li><img src="https://waliminanak.com/assets/img/branding.png" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Branding</li><li><img src="https://waliminanak.com/assets/img/logo-design.png" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Logo Design</li></ul>
+              </article>
+              <article class="x-card x-scard" data-b>
+                <div class="x-sgh"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a3 3 0 0 0-3-1z"/><path d="M12 8h2m-2 4h3m-3 4h2"/><path d="M18.5 5l.6 1.9L21 7.5l-1.9.6-.6 1.9-.6-1.9L16 7.5l1.9-.6z"/><path d="M18 13.5l.4 1.1 1.1.4-1.1.4-.4 1.1-.4-1.1-1.1-.4 1.1-.4z"/></svg><h3 data-t="c">AI Professional</h3></div>
+                <ul class="x-skills" data-t="i"><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Prompt Engineering</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l5 5L9 20H4v-5z"/><path d="M13.5 5.5l5 5"/></svg>AI Writing &amp; Communication</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>AI Brainstorming &amp; Planning</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>AI Research &amp; Insights</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 17v-5M11 17V7M16 17v-8M20 17V4"/></svg>AI Data Analysis</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 17l5-5 4 4 3-3 6 6"/><path d="M16 7.5l.5 1.5 1.5.5-1.5.5-.5 1.5-.5-1.5L14 9.5l1.5-.5z"/></svg>AI Content Creation</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>AI App Building</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4c3-1 5-1 6 0 1 1 1 3 0 6l-6 6-6-6z"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M8 10l-4 1 3 3M14 16l-1 4-3-3M6 18l-2 2"/></svg>AI App Deployment</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/><path d="M19 16l.6 1.9 1.9.6-1.9.6L19 21l-.6-1.9-1.9-.6 1.9-.6z"/></svg>Google AI Studio</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg>Gemini</li></ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="x-sec" id="certs">
+          <span class="x-blob x-blob--r" aria-hidden="true"></span>
+          <div class="x-wrap">
+            <div class="x-head"><h2 class="x-title" data-b data-t="c">My <span>Certifications</span></h2></div>
+            <div class="x-slider" tabindex="0" aria-label="Certifications, scroll sideways">
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/2Z0QPFC9XYNO.jpg" alt="Introduction to Front-End Development certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/2Z0QPFC9XYNO" target="_blank" rel="noopener" aria-label="Verify Introduction to Front-End Development"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">01</span>
+                <h3 data-t="c">Introduction to Front-End Development</h3>
+                <p data-t="w">Course by Meta, Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/IWTOHHQV251E.jpg" alt="Learn Bootstrap certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/IWTOHHQV251E" target="_blank" rel="noopener" aria-label="Verify Learn Bootstrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">02</span>
+                <h3 data-t="c">Learn Bootstrap</h3>
+                <p data-t="w">Course by Scrimba, Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/DH7CZ0CHUN16.jpg" alt="Web Development in React.js certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/DH7CZ0CHUN16" target="_blank" rel="noopener" aria-label="Verify Web Development in React.js"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">03</span>
+                <h3 data-t="c">Web Development in React.js: Build a Web App</h3>
+                <p data-t="w">Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/canva-ai-essentials-2026.jpg" alt="Canva Design's AI Essentials certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://waliminanak.com/assets/docs/canva-ai-essentials-2026.pdf" target="_blank" rel="noopener" aria-label="Open the Canva Design's AI Essentials certificate PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">04</span>
+                <h3 data-t="c">Canva Design's AI Essentials</h3>
+                <p data-t="w">Canva Design School · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/SO4361S9VTC2.jpg" alt="Google AI Professional Certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/specialization/SO4361S9VTC2" target="_blank" rel="noopener" aria-label="Verify Google AI Professional Certificate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">05</span>
+                <h3 data-t="c">Google AI Professional Certificate</h3>
+                <p data-t="w">Google, Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/359YKOG363E7.jpg" alt="AI Fundamentals certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/359YKOG363E7" target="_blank" rel="noopener" aria-label="Verify AI Fundamentals"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">06</span>
+                <h3 data-t="c">AI Fundamentals</h3>
+                <p data-t="w">Course by Google, Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/K15ZN4Y8UL0Y.jpg" alt="AI for Writing and Communicating certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/K15ZN4Y8UL0Y" target="_blank" rel="noopener" aria-label="Verify AI for Writing and Communicating"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">07</span>
+                <h3 data-t="c">AI for Writing and Communicating</h3>
+                <p data-t="w">Course by Google, Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/R2HD4MGCNSYP.jpg" alt="AI for Brainstorming and Planning certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/R2HD4MGCNSYP" target="_blank" rel="noopener" aria-label="Verify AI for Brainstorming and Planning"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">08</span>
+                <h3 data-t="c">AI for Brainstorming and Planning</h3>
+                <p data-t="w">Course by Google, Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/UZ9P0PDPIEK7.jpg" alt="AI for Research and Insights certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/UZ9P0PDPIEK7" target="_blank" rel="noopener" aria-label="Verify AI for Research and Insights"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">09</span>
+                <h3 data-t="c">AI for Research and Insights</h3>
+                <p data-t="w">Course by Google, Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/4Q04XNLDKNDR.jpg" alt="AI for Data Analysis certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/4Q04XNLDKNDR" target="_blank" rel="noopener" aria-label="Verify AI for Data Analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">10</span>
+                <h3 data-t="c">AI for Data Analysis</h3>
+                <p data-t="w">Course by Google, Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/GNZ9XA6A5VFY.jpg" alt="AI for Content Creation certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/GNZ9XA6A5VFY" target="_blank" rel="noopener" aria-label="Verify AI for Content Creation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">11</span>
+                <h3 data-t="c">AI for Content Creation</h3>
+                <p data-t="w">Course by Google, Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/3I9B8RJT5G9I.jpg" alt="AI for App Building certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/3I9B8RJT5G9I" target="_blank" rel="noopener" aria-label="Verify AI for App Building"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">12</span>
+                <h3 data-t="c">AI for App Building</h3>
+                <p data-t="w">Course by Google, Coursera · 2026</p>
+              </article>
+              <article class="x-card" data-b>
+                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/certs/GK2ED8GBMOI4.jpg" alt="AI for App Deployment certificate" loading="lazy" decoding="async" /><a class="x-arrow" href="https://www.coursera.org/account/accomplishments/verify/GK2ED8GBMOI4" target="_blank" rel="noopener" aria-label="Verify AI for App Deployment"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <span class="x-cnum" data-t="c">13</span>
+                <h3 data-t="c">AI for App Deployment</h3>
+                <p data-t="w">Course by Google, Coursera · 2026</p>
+              </article>
+            </div>
+            <div class="x-pager">
+              <button class="x-arr" type="button" data-dir="-1" aria-label="Previous certificate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+              <span class="x-dots" aria-hidden="true"></span><span class="x-count">1 / 13</span>
+              <button class="x-arr" type="button" data-dir="1" aria-label="Next certificate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="x-sec" id="contact">
+          <div class="x-wrap">
+            <div class="x-head">
+              <h2 class="x-title" data-b data-t="c">Contact <span>Me</span></h2>
+              <p class="x-sub" data-b data-t="w">Have a project in mind? Let's bring your ideas to life. Open to freelance work, collaborations, and open-source projects.</p>
+            </div>
+            <div class="x-grid3">
+              <article class="x-card x-ccard" data-b>
+                <h3 data-t="c">Email</h3>
+                <p data-t="c" id="x-mail">contact@waliminanak.com</p>
+                <div class="x-btns" data-f>
+                  <button class="x-btn" type="button" id="x-copy">Copy</button>
+                  <a class="x-btn x-btn--ghost" href="mailto:contact@waliminanak.com">Send email</a>
+                </div>
+              </article>
+              <article class="x-card x-ccard" data-b>
+                <h3 data-t="c">WhatsApp</h3>
+                <p data-t="c">+93 787 356 841</p>
+                <div class="x-btns" data-f><a class="x-btn" href="https://wa.me/93787356841" target="_blank" rel="noopener">Message me</a></div>
+              </article>
+              <article class="x-card x-ccard" data-b>
+                <h3 data-t="c">GitHub</h3>
+                <p data-t="c">iamminanak</p>
+                <div class="x-btns" data-f><a class="x-btn" href="https://github.com/iamminanak" target="_blank" rel="noopener">Open GitHub</a></div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="x-foot">
+        <div class="x-wrap"><span>© 2026 Wali M Minanak · Afghanistan</span><a href="#top">Back to top ↑</a></div>
+      </footer>
+    </div>
+
+    <div class="x-hud" role="status" aria-label="Build status">
+      <span class="x-avs" id="x-avs" aria-hidden="true"></span>
+      <span><strong id="x-agn">0</strong> agents<span class="x-hlab"> ·</span> <strong id="x-built">0</strong>/<span id="x-total">0</span><span class="x-hlab"> built</span></span>
+      <span class="x-tabs">
+        <button type="button" id="x-tour">Tour</button>
+        <button type="button" id="x-speed" aria-label="Animation speed">1x</button>
+        <button type="button" id="x-grid" aria-label="Toggle grid">◐</button>
+      </span>
+      <span class="x-bar" id="x-bar"></span>
+    </div>
+    <div class="x-toast" id="x-toast" role="status" aria-live="polite"></div>
+
+    <script src="hark.js"></script>
+    <script>
+      (function () {
+        var d = document, H = d.documentElement, W = window;
+        var RM = W.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var MOB = W.matchMedia("(max-width: 700px), (pointer: coarse)").matches;
+        var speed = 1, vw = W.innerWidth, vh = W.innerHeight;
+        var $ = function (id) { return d.getElementById(id); };
+        function cl(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
+        function eio(p) { return p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; }
+        function eo(p) { return 1 - Math.pow(1 - p, 3); }
+
+        /* ---------- copy email ---------- */
+        var toastEl = $("x-toast"), toastT;
+        function toast(m) { toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove("on"); }, 1800); }
+        $("x-copy").addEventListener("click", function () {
+          var t = "contact@waliminanak.com";
+          function fb() {
+            var r = d.createRange(); r.selectNodeContents($("x-mail"));
+            var s = W.getSelection(); s.removeAllRanges(); s.addRange(r);
+            var ok = false; try { ok = d.execCommand("copy"); } catch (e) {}
+            toast(ok ? "Email copied" : "Selected, press Ctrl/⌘ + C");
+          }
+          if (navigator.clipboard && W.isSecureContext) navigator.clipboard.writeText(t).then(function () { toast("Email copied"); }, fb); else fb();
+        });
+
+        /* ---------- sliders: dots, count, arrows ---------- */
+        var sliders = [].slice.call(d.querySelectorAll(".x-slider"));
+        sliders.forEach(function (s) {
+          var cards = [].slice.call(s.children), pager = s.nextElementSibling;
+          var dots = pager.querySelector(".x-dots"), cnt = pager.querySelector(".x-count"), di = [], cur = -1;
+          cards.forEach(function () { var i = d.createElement("i"); dots.appendChild(i); di.push(i); });
+          function stepW() { return cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : s.clientWidth; }
+          function upd() {
+            var max = s.scrollWidth - s.clientWidth;
+            var i = s.scrollLeft >= max - 4 ? cards.length - 1 : Math.round(s.scrollLeft / stepW());
+            i = Math.max(0, Math.min(cards.length - 1, i));
+            if (i !== cur) { if (cur >= 0) di[cur].classList.remove("on"); di[i].classList.add("on"); cur = i; cnt.textContent = i + 1 + " / " + cards.length; }
+          }
+          var tk = 0;
+          s.addEventListener("scroll", function () { if (!tk) { tk = 1; requestAnimationFrame(function () { tk = 0; upd(); }); } }, { passive: true });
+          [].forEach.call(pager.querySelectorAll(".x-arr"), function (b) {
+            b.addEventListener("click", function () { s.scrollBy({ left: +b.getAttribute("data-dir") * stepW(), behavior: RM ? "auto" : "smooth" }); });
+          });
+          upd();
+          s.xcards = cards;
+        });
+
+        /* ---------- HUD ---------- */
+        var secs = [].slice.call(d.querySelectorAll("main > section"));
+        $("x-tour").addEventListener("click", function () {
+          for (var i = 0; i < secs.length; i++) { var top = secs[i].getBoundingClientRect().top; if (top > 90) { W.scrollTo({ top: W.scrollY + top - 68, behavior: RM ? "auto" : "smooth" }); return; } }
+          W.scrollTo({ top: 0, behavior: RM ? "auto" : "smooth" });
+        });
+        $("x-speed").addEventListener("click", function () { speed = speed === 1 ? 2 : 1; this.textContent = speed + "x"; });
+        $("x-grid").addEventListener("click", function () { H.classList.toggle("x-nogrid"); });
+
+        var blocks = [].slice.call(d.querySelectorAll("[data-b]")), total = blocks.length, built = 0;
+        var builtEl = $("x-built"), bar = $("x-bar"), loadEl = $("x-load");
+        $("x-total").textContent = total;
+        function hud() { builtEl.textContent = built; bar.style.transform = "scaleX(" + (built / total).toFixed(3) + ")"; }
+
+        if (RM || !W.IntersectionObserver) {
+          loadEl && loadEl.remove();
+          blocks.forEach(function (b) { b.classList.add("is-built", "is-in", "is-done"); });
+          H.classList.add("x-ready"); built = total; hud(); W.xOK = 1;
+          return;
+        }
+
+        /* ---------- split text into units ---------- */
+        function split(el, mode) {
+          var units = [], nodes = [], tw = d.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+          while (tw.nextNode()) nodes.push(tw.currentNode);
+          nodes.forEach(function (n) {
+            if (!/\S/.test(n.nodeValue)) return;
+            var f = d.createDocumentFragment();
+            n.nodeValue.split(/(\s+)/).forEach(function (p) {
+              if (!p) return;
+              if (/^\s+$/.test(p)) { f.appendChild(d.createTextNode(p)); return; }
+              if (mode === "w") { var s = d.createElement("span"); s.className = "x-u"; s.textContent = p; f.appendChild(s); units.push(s); return; }
+              var w = d.createElement("span"); w.className = "x-wd";
+              Array.from(p).forEach(function (ch) { var c = d.createElement("span"); c.className = "x-u"; c.textContent = ch; w.appendChild(c); units.push(c); });
+              f.appendChild(w);
+            });
+            n.parentNode.replaceChild(f, n);
+          });
+          return units;
+        }
+        blocks.forEach(function (b, bi) {
+          var pe = b.hasAttribute("data-t") ? [b] : [].slice.call(b.querySelectorAll("[data-t]"));
+          b.parts = pe.map(function (el) {
+            var m = el.getAttribute("data-t"), u = null;
+            if (m === "i") u = [].slice.call(el.children).map(function (c) { c.classList.add("x-u"); return c; });
+            else if (m === "n") el.textContent = "0";
+            else u = split(el, m);
+            return { el: el, m: m, u: u, step: m === "c" ? 30 : m === "w" ? 30 : 70, n: m === "n" ? +el.getAttribute("data-n") : 0 };
+          });
+          b.img = b.querySelector("[data-img]");
+          var f = [].slice.call(b.querySelectorAll("[data-f]"));
+          if (!b.parts.length && !b.img && !f.length) f = [].slice.call(b.children);
+          f.forEach(function (e, k) { e.setAttribute("data-f", ""); e.style.setProperty("--k", k * 70 + "ms"); });
+          var o = d.createElement("span"); o.className = "x-o"; o.setAttribute("aria-hidden", "true");
+          o.innerHTML = '<svg><rect width="100%" height="100%" rx="' + (b.classList.contains("x-card") ? 18 : 6) + '" pathLength="1"/></svg><i class="x-hd"></i><b class="x-tg">0 × 0</b>';
+          b.appendChild(o);
+          b.xo = o; b.xr = o.querySelector("rect"); b.xt = o.querySelector(".x-tg");
+          b.idx = bi; b.slider = b.parentNode.classList.contains("x-slider") ? b.parentNode : null;
+        });
+        H.classList.add("x-ready");
+
+        /* ---------- rotating hero word ---------- */
+        var words = ["Web Developer", "Graphic Designer", "UI Designer", "AI Professional"];
+        var rot = { el: $("x-rot"), on: false, w: 0, n: 0, mode: 0, next: 0 };
+        rot.el.textContent = "";
+        function rotTick(t) {
+          if (!rot.on || t < rot.next) return;
+          var word = words[rot.w];
+          if (rot.mode === 0) { rot.n++; rot.el.textContent = word.slice(0, rot.n); if (rot.n >= word.length) { rot.mode = 1; rot.next = t + 1500; } else rot.next = t + 75; }
+          else if (rot.mode === 1) { rot.mode = 2; rot.next = t; }
+          else { rot.n--; rot.el.textContent = word.slice(0, rot.n); if (rot.n <= 0) { rot.w = (rot.w + 1) % words.length; rot.mode = 0; rot.next = t + 350; } else rot.next = t + 40; }
+        }
+
+        /* ---------- agents: slots of three roles ---------- */
+        var SLOTS = MOB ? 1 : 2, slots = [], agents = [];
+        var names = [["Layout", "Image", "Type"], ["Grid", "Assets", "Copy"]];
+        var cols = [["hsl(15,80%,55%)", "hsl(15,24%,98%)", "hsl(15,100%,85%)"], ["hsl(15,75%,65%)", "hsl(28,95%,72%)", "hsl(15,45%,90%)"]];
+        var avs = $("x-avs");
+        for (var si = 0; si < SLOTS; si++) {
+          var slot = { b: null, ag: [] };
+          for (var r = 0; r < 3; r++) {
+            var el = d.createElement("div"); el.className = "x-ag"; el.setAttribute("aria-hidden", "true");
+            el.innerHTML = '<svg viewBox="0 0 16 18"><path d="M1 1l13 7-6 1.6L5 16z" fill="' + cols[si][r] + '" stroke="hsl(15,12%,8%)" stroke-width="1.2" stroke-linejoin="round"/></svg><span style="background:' + cols[si][r] + '">' + names[si][r] + "</span>";
+            d.body.appendChild(el);
+            var side = MOB ? (r === 1 ? 1 : 0) : si;
+            var a = { el: el, side: side, py: MOB ? [0.3, 0.42, 0.56][r] : 0.3 + r * 0.12, ph: Math.random() * 6.28, key: "park", fly: null, x: 0, y: 0 };
+            var pk = parkPos(a); a.x = pk[0]; a.y = pk[1];
+            slot.ag.push(a); agents.push(a);
+            var dot = d.createElement("i"); dot.style.background = cols[si][r]; avs.appendChild(dot);
+          }
+          slots.push(slot);
+        }
+        $("x-agn").textContent = agents.length;
+        function parkPos(a) { return [a.side ? vw - 82 : 8, vh * a.py]; }
+
+        /* ---------- build queue ---------- */
+        var queue = [], bid = 0;
+        function enqueue(list) { list.forEach(function (b) { if (b.xq) return; b.xq = 1; queue.push(b); }); }
+        function finish(b) {
+          if (b.xf) return; b.xf = 1; b.xq = 1; built++; hud();
+          b.classList.remove("is-sel", "is-hd"); b.classList.add("is-built", "is-in", "is-done");
+          b.parts.forEach(function (p) { if (p.m === "n") p.el.textContent = p.n; });
+          var c = b.querySelector(".x-u.cur"); c && c.classList.remove("cur");
+          if (b.img) b.img.style.clipPath = "";
+          if (b.id === "x-h1a" && !rot.on) { rot.on = true; rot.next = 0; }
+          setTimeout(function () { b.xo.remove(); }, 600);
+        }
+        function startBuild(slot, b, t) {
+          var r = b.getBoundingClientRect();
+          if (r.bottom < -40 || r.top > vh + 40 || r.right < 0 || r.left > vw) { finish(b); return false; }
+          var sp = speed * (1 + Math.min(2.5, queue.length * 0.3));
+          var F = 560 / sp, O = 350 / sp, I = b.img ? 520 / sp : 0, T = F + O + I, sched = [];
+          b.parts.forEach(function (p) {
+            var dur = (p.m === "n" ? 700 : p.u.length * p.step) / sp;
+            sched.push({ p: p, t0: T, dur: dur, shown: 0 }); T += dur;
+          });
+          b.xd = [b.offsetWidth, b.offsetHeight];
+          b.classList.add("is-sel");
+          slot.b = { b: b, t0: t, F: F, O: O, I: I, T: T, end: T + 260 / sp, sched: sched, id: "b" + ++bid, cur: null, tagV: -1, fade: false, pad: b.img ? +(b.img.getAttribute("data-img") || 0) : 0 };
+          return true;
+        }
+        function perim(R, p) {
+          var w = R.width, h = R.height, dd = p * 2 * (w + h);
+          if (dd < w) return [R.left + dd, R.top]; dd -= w;
+          if (dd < h) return [R.right, R.top + dd]; dd -= h;
+          if (dd < w) return [R.right - dd, R.bottom]; dd -= w;
+          return [R.left, R.bottom - dd];
+        }
+
+        /* ---------- triggers ---------- */
+        var vio = new IntersectionObserver(function (es) {
+          var l = [];
+          es.forEach(function (e) {
+            if (!e.isIntersecting) return;
+            var el = e.target; vio.unobserve(el);
+            if (el.xcards) { el.xv = 1; el.xcards.forEach(function (c) { if (c.xh) l.push(c); }); } else l.push(el);
+          });
+          l.sort(function (a, b) { return a.idx - b.idx; });
+          enqueue(l);
+        }, { rootMargin: "0px 0px -28% 0px", threshold: 0 });
+        blocks.forEach(function (b) { if (!b.slider && !b.closest("#hero")) vio.observe(b); });
+        sliders.forEach(function (s) {
+          vio.observe(s);
+          var hio = new IntersectionObserver(function (es) {
+            es.forEach(function (e) {
+              var c = e.target;
+              if (e.intersectionRatio >= 0.6 && !c.xh) { c.xh = 1; hio.unobserve(c); if (s.xv) enqueue([c]); }
+            });
+          }, { root: s, threshold: 0.6 });
+          s.xcards.forEach(function (c) { hio.observe(c); });
+        });
+        var sTick = 0;
+        W.addEventListener("scroll", function () {
+          if (sTick) return; sTick = 1;
+          requestAnimationFrame(function () {
+            sTick = 0;
+            if (W.scrollY + vh >= H.scrollHeight - 6) {
+              sliders.forEach(function (s) { s.xv = 1; });
+              enqueue(blocks.filter(function (b) { return !b.slider || b.xh; }));
+            }
+          });
+        }, { passive: true });
+        W.addEventListener("resize", function () { vw = W.innerWidth; vh = W.innerHeight; });
+
+        /* ---------- intro (≤1.2s, skippable) ---------- */
+        var lpct = $("x-lpct"), lt0 = performance.now(), heroOn = false, EV = ["pointerdown", "wheel", "touchstart", "keydown"];
+        function startHero() { if (heroOn) return; heroOn = true; enqueue(blocks.filter(function (b) { return b.closest("#hero"); })); }
+        function endLoader() {
+          startHero();
+          EV.forEach(function (ev) { W.removeEventListener(ev, endLoader); });
+          if (!loadEl) return;
+          var L = loadEl; loadEl = null; L.classList.add("out"); setTimeout(function () { L.remove(); }, 320);
+        }
+        setTimeout(endLoader, 900);
+        EV.forEach(function (ev) { W.addEventListener(ev, endLoader, { passive: true }); });
+
+        /* ---------- the one rAF loop ---------- */
+        var raf = 0, last = performance.now();
+        function tick(t) {
+          raf = 0;
+          if (d.hidden) return;
+          if (loadEl) lpct.textContent = "Building · " + Math.min(100, Math.round(((t - lt0) / 900) * 100)) + "%";
+          rotTick(t);
+          for (var s = 0; s < slots.length; s++) {
+            var S = slots[s];
+            while (!S.b && queue.length) { var nb = queue.shift(); if (nb.xf) continue; if (startBuild(S, nb, t)) break; }
+          }
+          /* reads */
+          var R = [];
+          for (s = 0; s < slots.length; s++) {
+            var B = slots[s].b; if (!B) { R.push(null); continue; }
+            var b = B.b, first = null;
+            for (var q = 0; q < B.sched.length && !first; q++) if (B.sched[q].p.u && B.sched[q].p.u.length) first = B.sched[q].p.u[0];
+            R.push({
+              o: b.xo.getBoundingClientRect(),
+              i: b.img ? b.img.getBoundingClientRect() : null,
+              c: (B.cur || first) ? (B.cur || first).getBoundingClientRect() : null,
+              atCur: !!B.cur
+            });
+          }
+          /* writes */
+          for (s = 0; s < slots.length; s++) {
+            var S2 = slots[s], B2 = S2.b, ag = S2.ag, rr = R[s];
+            if (!B2) { for (var k = 0; k < 3; k++) goal(ag[k], "park", null, t); continue; }
+            var bb = B2.b, e = t - B2.t0;
+            var po = cl((e - B2.F) / B2.O);
+            if (po > 0 && B2.po !== po) { bb.xr.style.strokeDashoffset = (1 - eo(po)).toFixed(4); B2.po = po; }
+            var tv = Math.round(eo(po) * 100);
+            if (tv !== B2.tagV) { B2.tagV = tv; bb.xt.textContent = Math.round((bb.xd[0] * tv) / 100) + " × " + Math.round((bb.xd[1] * tv) / 100); }
+            if (po >= 1 && !B2.hd) { B2.hd = 1; bb.classList.add("is-hd"); }
+            var O = rr.o, Lp = po <= 0 ? [O.left, O.top] : po < 1 ? perim(O, eo(po)) : [O.left, O.top];
+            goal(ag[0], B2.id, Lp, t, B2.F);
+            var pi = bb.img ? cl((e - B2.F - B2.O) / B2.I) : 1, ip;
+            if (bb.img) {
+              var I = rr.i, ep = eio(pi);
+              ip = [I.left + I.width * ep, I.top + I.height * ep];
+              if (e >= B2.F + B2.O && !B2.imgDone) {
+                var pd = B2.pad;
+                if (pi >= 1) { B2.imgDone = 1; bb.img.style.clipPath = "none"; }
+                else { var rm = "calc(" + ((1 - ep) * 100).toFixed(2) + "% + " + (pd - 2 * pd * ep).toFixed(1) + "px)"; bb.img.style.clipPath = "inset(" + -pd + "px " + rm + " " + rm + " " + -pd + "px)"; }
+              }
+            } else ip = [O.right - 18, O.bottom - 18];
+            goal(ag[1], B2.id, ip, t, B2.F);
+            var ts = B2.F + B2.O + B2.I;
+            if (e >= ts && !B2.fade) { B2.fade = true; bb.classList.add("is-in"); }
+            for (var j = 0; j < B2.sched.length; j++) {
+              var sc = B2.sched[j], p = sc.p;
+              if (e < sc.t0) break;
+              if (p.m === "n") { var v = Math.round(p.n * eo(cl((e - sc.t0) / sc.dur))); if (v !== sc.shown) { sc.shown = v; p.el.textContent = v; } continue; }
+              var want = Math.min(p.u.length, Math.floor(((e - sc.t0) / sc.dur) * p.u.length) + 1);
+              while (sc.shown < want) {
+                var u = p.u[sc.shown++]; u.classList.add("on");
+                if (p.m !== "i") { if (B2.cur) B2.cur.classList.remove("cur"); u.classList.add("cur"); }
+                B2.cur = u;
+              }
+            }
+            var C = rr.c, tp = C ? (rr.atCur ? [C.right + 2, C.top + C.height * 0.55] : [C.left, C.top + C.height * 0.55]) : [O.left + 14, O.bottom - 14];
+            goal(ag[2], B2.id, tp, t, B2.F);
+            if (e >= B2.end) { S2.b = null; finish(bb); }
+          }
+          for (var a2 = 0; a2 < agents.length; a2++) place(agents[a2], t);
+          last = t;
+          raf = requestAnimationFrame(tick);
+        }
+        function goal(a, key, pt, t, dur) {
+          if (key === "park") pt = parkPos(a);
+          if (a.key !== key) { a.key = key; a.fly = { x: a.x, y: a.y, t0: t, dur: key === "park" ? 650 : Math.max(320, dur || 560) }; }
+          a.gx = pt[0]; a.gy = pt[1];
+        }
+        function place(a, t) {
+          var x = a.gx, y = a.gy;
+          if (a.fly) {
+            var f = a.fly, p = cl((t - f.t0) / f.dur), e = eio(p), dx = x - f.x, dy = y - f.y, dist = Math.sqrt(dx * dx + dy * dy) || 1;
+            var arc = Math.sin(Math.PI * p) * Math.min(90, dist * 0.2);
+            x = f.x + dx * e - (dy / dist) * arc; y = f.y + dy * e + (dx / dist) * arc;
+            if (p >= 1) a.fly = null;
+          } else if (a.key === "park") { x += Math.sin(t / 900 + a.ph) * 2.5; y += Math.cos(t / 1100 + a.ph) * 2.5; }
+          a.x = x; a.y = y;
+          a.el.style.transform = "translate3d(" + (x - 1).toFixed(1) + "px," + (y - 1).toFixed(1) + "px,0)";
+        }
+        d.addEventListener("visibilitychange", function () { if (!d.hidden && !raf) raf = requestAnimationFrame(tick); });
+        raf = requestAnimationFrame(tick);
+        hud();
+        W.xOK = 1;
+      })();
+    </script>
+  </body>
+</html>
