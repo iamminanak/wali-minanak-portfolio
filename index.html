@@ -131,10 +131,10 @@
       .x-stat span { display: block; margin-top: .4rem; font-size: .85rem; }
 
       /* cards */
-      .x-card { position: relative; background: var(--container-color); border-radius: 1.5rem; padding: 1rem 1rem 3rem; overflow: hidden; isolation: isolate; }
+      .x-card { position: relative; background: var(--container-color); border-radius: 1.5rem; padding: 1rem 1rem 1.75rem; overflow: hidden; isolation: isolate; }
       .x-card::before { content: ""; position: absolute; z-index: -1; width: 220px; height: 220px; right: -80px; bottom: -90px; border-radius: 50%; background: radial-gradient(circle, hsla(var(--hue), 80%, 55%, .26), transparent 70%); pointer-events: none; }
       .x-cimg { position: relative; aspect-ratio: 16 / 10; border-radius: 1rem; overflow: hidden; background: var(--black-color); margin-bottom: 1.25rem; }
-      .x-cimg img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s var(--x-e); }
+      .x-cimg img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; transition: transform .6s var(--x-e); }
       .x-card:hover .x-cimg img { transform: scale(1.04); }
       #certs .x-cimg { aspect-ratio: 4 / 3; }
       #certs .x-cimg img { object-position: center; }
@@ -152,6 +152,8 @@
       .x-slider::-webkit-scrollbar { display: none; }
       .x-slider:focus-visible { outline: 2px solid var(--first-color); outline-offset: 4px; border-radius: 1.5rem; }
       .x-slider > .x-card { flex: 0 0 calc((100% - 1.5rem) / 2); scroll-snap-align: start; }
+      @media (min-width: 1000px) { .x-slider > .x-card { flex-basis: calc((100% - 3rem) / 3); } }
+      @media (min-width: 1400px) { .x-slider > .x-card { flex-basis: calc((100% - 4.5rem) / 4); } }
       #certs .x-slider > .x-card { flex-basis: calc((100% - 3rem) / 3); }
       .x-pager { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1.25rem; }
       .x-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; }
@@ -170,21 +172,25 @@
       /* services, skills, contact */
       .x-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
       .x-grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-      .x-scard { padding: 2rem 1.5rem 2.5rem; }
+      .x-scard { padding: 1.5rem 1.35rem 1.75rem; }
       .x-list { list-style: none; padding: 0; margin: 1.1rem 0 0; display: grid; gap: .45rem; }
       .x-list li { position: relative; padding-left: 1.1rem; font-size: .92rem; }
       .x-list li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--first-color); }
       .x-skills { list-style: none; padding: 0; margin: 1.1rem 0 0; display: flex; flex-wrap: wrap; gap: .55rem; }
-      .x-skills li { color: var(--white-color); font-weight: 500; font-size: .9rem; border: 1px solid var(--border-color); border-radius: 4rem; padding: .45rem 1rem; background: var(--body-color); }
-      .x-grid4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-      @media (min-width: 1400px) { .x-grid4 { grid-template-columns: repeat(4, 1fr); } }
+      .x-skills li { color: var(--white-color); font-weight: 500; font-size: .85rem; border: 1px solid var(--border-color); border-radius: 4rem; padding: .35rem .8rem; background: var(--body-color); }
+      .x-grid4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; align-items: start; }
+      @media (min-width: 1100px) { .x-grid4 { grid-template-columns: repeat(4, 1fr); } }
+      #services .x-scard { padding: 1.35rem 1.25rem 1.5rem; }
+      #services .x-card p { font-size: .88rem; }
+      #services .x-list li { font-size: .86rem; }
+      .x-grid3 { align-items: start; }
       .x-snum { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
       .x-sico { width: 1.5rem; height: 1.5rem; flex: none; color: var(--first-color); margin-bottom: .4rem; }
       .x-sgh { display: flex; align-items: center; gap: .65rem; }
       .x-sgh h3 { margin: 0; }
-      .x-sgh > img, .x-sgh > svg { width: 32px; height: 32px; flex: none; object-fit: contain; color: var(--first-color); }
+      .x-sgh > img, .x-sgh > svg { width: 22px; height: 22px; flex: none; object-fit: contain; color: var(--first-color); }
       .x-skills li { display: inline-flex; align-items: center; gap: .5rem; }
-      .x-skills li > img, .x-skills li > svg { width: 28px; height: 28px; flex: none; object-fit: contain; color: var(--first-color); }
+      .x-skills li > img, .x-skills li > svg { width: 16px; height: 16px; flex: none; object-fit: contain; color: var(--first-color); }
       .xj .x-skills .x-u > img, .xj .x-skills .x-u > svg { opacity: 0; transform: scale(.6); transition: opacity .35s ease, transform .45s var(--x-e); }
       .xj .x-skills .x-u.on > img, .xj .x-skills .x-u.on > svg, .xj .is-built .x-skills .x-u > img, .xj .is-built .x-skills .x-u > svg { opacity: 1; transform: none; }
       .x-ccard { text-align: center; padding: 2rem 1.5rem 2.25rem; }
@@ -359,13 +365,13 @@
             <div class="x-head"><h2 class="x-title" data-b data-t="c">View My <span>Work</span></h2></div>
             <div class="x-slider" tabindex="0" aria-label="Projects, scroll sideways">
               <article class="x-card" data-b>
-                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/work-img-3.png" alt="Mutabar Properties Portal screenshot" loading="lazy" decoding="async" /><a class="x-arrow" href="https://mutabar-properties-af.waliminanak.chatgpt.site/" target="_blank" rel="noopener" aria-label="Open Mutabar Properties Portal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <div class="x-cimg" data-img><img src="img/mutabar.jpg" alt="Mutabar Properties Portal screenshot" loading="lazy" decoding="async" /><a class="x-arrow" href="https://mutabar-properties-af.waliminanak.chatgpt.site/" target="_blank" rel="noopener" aria-label="Open Mutabar Properties Portal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
                 <span class="x-cnum" data-t="c">01</span>
                 <h3 data-t="c">Mutabar Properties Portal</h3>
                 <p data-t="w">A property management platform to organize and manage real estate listings in one place.</p>
               </article>
               <article class="x-card" data-b>
-                <div class="x-cimg" data-img><img src="https://waliminanak.com/assets/img/jahangsm.png" alt="Jahan GSM landing page screenshot" loading="lazy" decoding="async" /><a class="x-arrow" href="https://jahangsm.vercel.app/" target="_blank" rel="noopener" aria-label="Open Jahan GSM at jahangsm.vercel.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
+                <div class="x-cimg" data-img><img src="img/jahangsm.jpg" alt="Jahan GSM landing page screenshot" loading="lazy" decoding="async" /><a class="x-arrow" href="https://jahangsm.vercel.app/" target="_blank" rel="noopener" aria-label="Open Jahan GSM at jahangsm.vercel.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a></div>
                 <span class="x-cnum" data-t="c">02</span>
                 <h3 data-t="c">Jahan GSM</h3>
                 <p data-t="w">A landing page for Jahan GSM Mobile Phone Repair Center.</p>
@@ -432,8 +438,8 @@
               <article class="x-card x-scard" data-b>
                 <div class="x-snum"><span class="x-cnum" data-t="c">04</span><svg class="x-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/><path d="M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7z"/><path d="M5 2.5l.5 1.5 1.5.5-1.5.5L5 6.5 4.5 5 3 4.5l1.5-.5z"/></svg></div>
                 <h3 data-t="c">AI Professional</h3>
-                <p data-t="w">I use AI tools to plan, research, create and ship faster — from content and data insights to building and deploying AI-powered apps.</p>
-                <ul class="x-list" data-t="w"><li>AI-Powered App Building &amp; Deployment</li><li>Prompt Engineering</li><li>AI Content Creation</li><li>AI Research &amp; Data Analysis</li><li>AI Writing &amp; Communication</li><li>AI Brainstorming &amp; Planning</li></ul>
+                <p data-t="w">Building and shipping AI-powered apps and content.</p>
+                <ul class="x-list" data-t="w"><li>AI App Building &amp; Deployment</li><li>Prompt Engineering</li><li>AI Content Creation</li><li>AI Data Analysis</li></ul>
               </article>
             </div>
           </div>
@@ -445,15 +451,15 @@
             <div class="x-grid3">
               <article class="x-card x-scard" data-b>
                 <div class="x-sgh"><img src="https://waliminanak.com/assets/img/front-end.svg" alt="" width="32" height="32" loading="lazy" decoding="async" onerror="this.style.display='none'" /><h3 data-t="c">Front-End</h3></div>
-                <ul class="x-skills" data-t="i"><li><img src="https://waliminanak.com/assets/img/skills-frontend-1.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />HTML</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-2.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />CSS</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-3.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />JavaScript</li><li><img src="https://waliminanak.com/assets/img/bootstrap.png" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Bootstrap</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-6.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Git</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-7.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />GitHub</li><li><img src="https://waliminanak.com/assets/img/skills-backend-3.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Node.js</li><li><img src="https://waliminanak.com/assets/img/npm.png" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />npm</li></ul>
+                <ul class="x-skills" data-t="i"><li><img src="https://waliminanak.com/assets/img/skills-frontend-1.svg" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />HTML</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-2.svg" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />CSS</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-3.svg" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />JavaScript</li><li><img src="https://waliminanak.com/assets/img/bootstrap.png" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />Bootstrap</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-6.svg" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />Git</li><li><img src="https://waliminanak.com/assets/img/skills-frontend-7.svg" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />GitHub</li><li><img src="https://waliminanak.com/assets/img/skills-backend-3.svg" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />Node.js</li><li><img src="https://waliminanak.com/assets/img/npm.png" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />npm</li></ul>
               </article>
               <article class="x-card x-scard" data-b>
                 <div class="x-sgh"><img src="https://waliminanak.com/assets/img/graphic-design.svg" alt="" width="32" height="32" loading="lazy" decoding="async" onerror="this.style.display='none'" /><h3 data-t="c">Graphic Design</h3></div>
-                <ul class="x-skills" data-t="i"><li><img src="https://waliminanak.com/assets/img/ps.png" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Adobe Photoshop</li><li><img src="https://waliminanak.com/assets/img/canva.webp" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Canva</li><li><img src="https://waliminanak.com/assets/img/figma.svg" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Figma</li><li><img src="https://waliminanak.com/assets/img/branding.png" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Branding</li><li><img src="https://waliminanak.com/assets/img/logo-design.png" alt="" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none'" />Logo Design</li></ul>
+                <ul class="x-skills" data-t="i"><li><img src="https://waliminanak.com/assets/img/ps.png" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />Adobe Photoshop</li><li><img src="https://waliminanak.com/assets/img/canva.webp" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />Canva</li><li><img src="https://waliminanak.com/assets/img/figma.svg" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />Figma</li><li><img src="https://waliminanak.com/assets/img/branding.png" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />Branding</li><li><img src="https://waliminanak.com/assets/img/logo-design.png" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.style.display='none'" />Logo Design</li></ul>
               </article>
               <article class="x-card x-scard" data-b>
                 <div class="x-sgh"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a3 3 0 0 0-3-1z"/><path d="M12 8h2m-2 4h3m-3 4h2"/><path d="M18.5 5l.6 1.9L21 7.5l-1.9.6-.6 1.9-.6-1.9L16 7.5l1.9-.6z"/><path d="M18 13.5l.4 1.1 1.1.4-1.1.4-.4 1.1-.4-1.1-1.1-.4 1.1-.4z"/></svg><h3 data-t="c">AI Professional</h3></div>
-                <ul class="x-skills" data-t="i"><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Prompt Engineering</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l5 5L9 20H4v-5z"/><path d="M13.5 5.5l5 5"/></svg>AI Writing &amp; Communication</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>AI Brainstorming &amp; Planning</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>AI Research &amp; Insights</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 17v-5M11 17V7M16 17v-8M20 17V4"/></svg>AI Data Analysis</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 17l5-5 4 4 3-3 6 6"/><path d="M16 7.5l.5 1.5 1.5.5-1.5.5-.5 1.5-.5-1.5L14 9.5l1.5-.5z"/></svg>AI Content Creation</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>AI App Building</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4c3-1 5-1 6 0 1 1 1 3 0 6l-6 6-6-6z"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M8 10l-4 1 3 3M14 16l-1 4-3-3M6 18l-2 2"/></svg>AI App Deployment</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/><path d="M19 16l.6 1.9 1.9.6-1.9.6L19 21l-.6-1.9-1.9-.6 1.9-.6z"/></svg>Google AI Studio</li><li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg>Gemini</li></ul>
+                <ul class="x-skills" data-t="i"><li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Prompt Engineering</li><li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 17v-5M11 17V7M16 17v-8M20 17V4"/></svg>AI Data Analysis</li><li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 17l5-5 4 4 3-3 6 6"/><path d="M16 7.5l.5 1.5 1.5.5-1.5.5-.5 1.5-.5-1.5L14 9.5l1.5-.5z"/></svg>AI Content Creation</li><li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>AI App Building</li><li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/><path d="M19 16l.6 1.9 1.9.6-1.9.6L19 21l-.6-1.9-1.9-.6 1.9-.6z"/></svg>Google AI Studio</li><li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg>Gemini</li></ul>
               </article>
             </div>
           </div>
@@ -802,6 +808,16 @@
           if (sTick) return; sTick = 1;
           requestAnimationFrame(function () {
             sTick = 0;
+            blocks.forEach(function (b) {
+              if (b.xf || (!heroOn && b.closest("#hero"))) return;
+              if (b.getBoundingClientRect().bottom < 0) {
+                slots.forEach(function (S) { if (S.b && S.b.b === b) S.b = null; });
+                finish(b);
+              }
+            });
+            slots.forEach(function (S) { if (S.b) { var r = S.b.b.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) { var bb = S.b.b; S.b = null; finish(bb); } } });
+            queue = queue.filter(function (b) { return !b.xf; });
+            queue.sort(function (a, b) { return a.getBoundingClientRect().top - b.getBoundingClientRect().top; });
             if (W.scrollY + vh >= H.scrollHeight - 6) {
               sliders.forEach(function (s) { s.xv = 1; });
               enqueue(blocks.filter(function (b) { return !b.slider || b.xh; }));
